@@ -1,8 +1,6 @@
 module github.com/diadata-org/keysigner
 
-go 1.23.0
-
-toolchain go1.24.2
+go 1.26.11
 
 require (
 	github.com/ethereum/go-ethereum v1.15.7
